@@ -1,10 +1,29 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@400;500;600;700&display=swap");
+
 body {
   background-color: #e5d2b8;
   color: #333333;
-  font-family: Arial, sans-serif;
+  font-family: "DM Sans", sans-serif;
   margin: 0;
 }
 
+h1,
+h2,
+h3 {
+  font-family: "Playfair Display", serif;
+}
+
+p {
+  font-size: 17px;
+  line-height: 1.7;
+  max-width: 900px;
+  text-align: left;
+  margin-top: 0;
+}
+
+li {
+  margin-bottom: 15px;
+}
 header {
   display: flex;
   justify-content: space-between;
@@ -23,6 +42,22 @@ header {
   flex: 1;
 }
 
+h1 {
+  font-weight: 400;
+  font-style: normal;
+  color: #8b3a2b;
+  font-size: 36px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.subtitulo {
+  color: #8b3a2b;
+  font-size: 18px;
+  text-align: center;
+  margin: 0;
+}
+
 .redes {
   display: flex;
   align-items: center;
@@ -34,6 +69,34 @@ header {
   width: 60px;
   height: 60px;
 }
+
+.modos {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-left: 20px;
+}
+
+.modos button {
+  padding: 6px 8px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 14px;
+  border: none;
+}
+
+#modo-oscuro {
+  background-color: #333333;
+  color: white;
+}
+
+#modo-claro {
+  background-color: #f8f1e7;
+  color: #8b3a2b;
+  border: 1px solid #d8c8b5;
+}
+
 
 nav {
   background-color: #8b3a2b;
@@ -53,36 +116,15 @@ nav a:hover {
   color: #d8a15d;
 }
 
+
+
 .contenedor {
   max-width: 1100px;
   margin: 0 auto;
   padding: 24px;
-
   display: grid;
   grid-template-columns: 2fr 1fr;
   gap: 30px;
-}
-
-.foto-principal {
-  display: block;
-  margin: 0 auto;
-  width: 600px;
-  max-width: 100%;
-  height: auto;
-}
-
-h1 {
-  color: #8b3a2b;
-  font-size: 36px;
-  margin-bottom: 20px;
-  text-align: center;
-}
-
-.subtitulo {
-  color: #8b3a2b;
-  font-size: 18px;
-  text-align: center;
-  margin: 0;
 }
 
 h2 {
@@ -93,16 +135,9 @@ h2 {
 
 h3 {
   color: #8b3a2b;
+  font-weight: 600;
   font-size: 22px;
   margin-bottom: 20px;
-}
-
-p {
-  font-size: 17px;
-  line-height: 1.7;
-  max-width: 900px;
-  text-align: left;
-  margin-top: 0;
 }
 
 .seccion {
@@ -127,21 +162,18 @@ p {
   border-radius: 15px;
 }
 
+
+
 aside {
   background-color: #f8f1e7;
   padding: 20px;
   border-radius: 15px;
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.18);
-
   align-self: flex-start;
 }
 
 aside h2 {
   margin-top: 0;
-}
-
-aside h3 {
-  font-size: 22px;
 }
 
 aside a {
@@ -153,10 +185,6 @@ aside a:hover {
   color: #d8a15d;
 }
 
-iframe {
-  max-width: 100%;
-}
-
 .video {
   width: 100%;
   aspect-ratio: 16 / 9;
@@ -164,9 +192,52 @@ iframe {
   border: 0;
 }
 
-li {
-  margin-bottom: 15px;
+
+.titulo-tarjetas {
+  text-align: center;
+  padding: 10px;
+  margin-bottom: 25px;
 }
+
+.tarjetas {
+  margin-bottom: 30px;
+}
+
+.card {
+  height: 100%;
+  background-color: #f8f1e7;
+  color: #333333;
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.tarjetas .row {
+  row-gap: 20px;
+}
+
+.card-body .btn-solid {
+  margin-top: auto;
+}
+
+.card-img-top {
+  height: 180px;
+  object-fit: cover;
+}
+
+.btn-solid.theme-primary {
+  color: white;
+  background-color: #8b3a2b;
+}
+
+.btn-solid.theme-primary:hover {
+  background-color: #d8a15d;
+  color: #333333;
+}
+
+
 
 footer {
   background-color: #f8f1e7;
@@ -174,7 +245,6 @@ footer {
   padding: 20px;
   border-radius: 15px;
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.18);
-
   display: flex;
   justify-content: space-around;
   align-items: center;
@@ -207,6 +277,123 @@ footer {
   height: 300px;
 }
 
+#webmaster {
+  background-color: #8b3a2b;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#webmaster:hover {
+  background-color: #d8a15d;
+  color: #333333;
+}
+
+.copyright {
+  text-align: center;
+  font-size: 13px;
+  color: #666666;
+  margin: 15px;
+}
+
+
+body.modo-oscuro {
+  background-color: #181818;
+  color: #eeeeee;
+}
+
+
+
+.modo-oscuro h1,
+.modo-oscuro h2,
+.modo-oscuro h3,
+.modo-oscuro p,
+.modo-oscuro li {
+  color: #eeeeee;
+}
+
+.modo-oscuro .subtitulo {
+  color: #eeeeee;
+}
+
+.modo-oscuro .copyright {
+  color: #cccccc;
+}
+
+
+
+.modo-oscuro .receta > section,
+.modo-oscuro aside,
+.modo-oscuro footer,
+.modo-oscuro .card {
+  background-color: #292929;
+  color: #eeeeee;
+}
+
+.modo-oscuro .seccion {
+  background-color: #444444;
+  color: #eeeeee;
+}
+
+
+.modo-oscuro nav {
+  background-color: #111111;
+}
+
+.modo-oscuro nav a,
+.modo-oscuro aside a {
+  color: #eeeeee;
+}
+
+
+
+.modo-oscuro #webmaster {
+  background-color: #444444;
+  color: #eeeeee;
+  border: 1px solid #666666;
+}
+
+.modo-oscuro .btn-solid.theme-primary {
+  background-color: #444444;
+  color: white;
+}
+
+
+.modo-oscuro nav a:hover,
+.modo-oscuro aside a:hover {
+  color: #d8a15d;
+}
+
+
+
+.modo-oscuro #webmaster:hover {
+  background-color: #555555;
+  color: #ffffff;
+}
+
+
+.modo-oscuro #modo-oscuro:hover {
+  background-color: #555555;
+}
+
+
+
+.modo-oscuro #modo-claro:hover {
+  background-color: #d8a15d;
+  color: #222222;
+}
+
+
+.modo-oscuro .btn-solid.theme-primary:hover {
+  background-color: #d8a15d;
+  color: #222222;
+}
+
+
 @media (max-width: 600px) {
   header {
     flex-direction: column;
@@ -232,13 +419,9 @@ footer {
     padding: 15px;
   }
 
-  aside {
-    width: auto;
-  }
-
   .mapa {
     width: 100%;
-    height: 300px;
+    height: 200px;
   }
 
   h1 {
@@ -253,10 +436,6 @@ footer {
     font-size: 20px;
   }
 
-  body {
-    padding: 0 12px;
-  }
-
   p {
     font-size: 16px;
   }
@@ -266,7 +445,4 @@ footer {
     text-align: center;
   }
 
-  .footer-info {
-    align-items: center;
-  }
 }
